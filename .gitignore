@@ -1,0 +1,20 @@
+# Terraform state files
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Terraform variable files (may contain secrets)
+terraform.tfvars
+*.tfvars
+
+# Local Terraform directories
+.terraform/
+.terraform.lock.hcl
+
+# Editor / working copies
+main.tf-working
+
+# OS junk
+.DS_Store
+
